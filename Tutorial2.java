@@ -1,5 +1,5 @@
 // jiratheep subsanor 692115009
-
+//I wrote this code myself and did not use generative AI to produce any part of it.
 
 import java.util.Scanner;
 
