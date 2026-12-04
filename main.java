@@ -1,15 +1,20 @@
 import java.util.Scanner;
-class student {
-private String Fname = "";
-private String Lname = "";
-public student() {
-    
-}
-public static void main(String[] args){
-    Scanner scanner = new Scanner(System.in);
+import java.util.Vector;
 
-    System.out.println("Enter int");
-    int myint = scanner.nextInt();
-    
+public static void main(String[] args){
+    Scanner in = new Scanner(new File("data.csv"));
+    Scanner sc = new Scanner(System.in);
+    double[] col1 = new double[100];
+    double[] col2 = new double[100];
+    int count = 0;
+    for(int i;in.hasNext();i++){
+        in.hasNext();
+    }
+    while (true) {
+        
+        break;
+    }
+    System.out.printf("Sum of column 1: %.2f%n", sum1);
+
 }
-}
+
